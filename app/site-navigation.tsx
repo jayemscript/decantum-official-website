@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 
 const links = [
   { href: "#world", label: "The world" },
@@ -11,9 +12,7 @@ const links = [
 function Mark() {
   return (
     <a className="brand" href="#top" aria-label="Decantum home">
-      <svg className="brand-symbol" viewBox="0 0 26 28" aria-hidden="true">
-        <path d="M3 4h5v20H3zM11 1h5v26h-5zM19 8h5v16h-5z" />
-      </svg>
+      <Image className="brand-emblem" src="/images/Decantum Biotech Iris Emblem.png" alt="" width={48} height={48} sizes="48px" />
       <span>DECANTUM</span>
     </a>
   );

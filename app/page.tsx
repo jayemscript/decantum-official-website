@@ -1,4 +1,5 @@
 import Image from "next/image";
+import BackgroundAudio from "./background-audio";
 import SiteNavigation from "./site-navigation";
 
 const people = [
@@ -51,6 +52,7 @@ function Arrow() {
 export default function Home() {
   return (
     <>
+      <BackgroundAudio />
       <a className="skip-link" href="#main">
         Skip to content
       </a>
@@ -254,7 +256,7 @@ export default function Home() {
             <p className="eyebrow">
               <span /> THE STORY IS JUST BEGINNING
             </p>
-            <a className="brand brand-large" href="#top" aria-label="Decantum home"><svg className="brand-symbol" viewBox="0 0 26 28" aria-hidden="true"><path d="M3 4h5v20H3zM11 1h5v26h-5zM19 8h5v16h-5z"/></svg><span>DECANTUM</span></a>
+            <a className="brand brand-large" href="#top" aria-label="Decantum home"><Image className="brand-emblem" src="/images/Decantum Biotech Iris Emblem.png" alt="" width={96} height={96} sizes="96px"/><span>DECANTUM</span></a>
             <p className="season">
               S E A S O N &nbsp; I <span>—</span> O R I G I N S
             </p>
@@ -268,7 +270,7 @@ export default function Home() {
         </section>
       </main>
       <footer className="footer">
-        <a className="brand" href="#top" aria-label="Decantum home"><svg className="brand-symbol" viewBox="0 0 26 28" aria-hidden="true"><path d="M3 4h5v20H3zM11 1h5v26h-5zM19 8h5v16h-5z"/></svg><span>DECANTUM</span></a>
+        <a className="brand" href="#top" aria-label="Decantum home"><Image className="brand-emblem" src="/images/Decantum Biotech Iris Emblem.png" alt="" width={48} height={48} sizes="48px"/><span>DECANTUM</span></a>
         <span>HUMANITY, REIMAGINED.</span>
         <a href="#top">BACK TO TOP ↑</a>
         <small>© 2026 DECANTUM. ALL LIVES RESERVED.</small>
