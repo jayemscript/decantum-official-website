@@ -58,15 +58,8 @@ export default function Home() {
       </a>
       <SiteNavigation />
       <main id="main">
+        <div className="hero-stage">
         <section id="top" className="hero" aria-labelledby="hero-title">
-          <Image
-            className="hero-image"
-            src="/images/decantum-city.png"
-            alt="Rain and smoke hang over a dystopian city dominated by Blink Industries."
-            fill
-            priority
-            sizes="100vw"
-          />
           <div className="hero-shade" />
           <div className="hero-copy">
             <p className="eyebrow">
@@ -96,6 +89,7 @@ export default function Home() {
             01 — 08 <span> / </span> THE AGE OF DECANTUM
           </span>
         </section>
+        </div>
         <section id="world" className="world section-pad">
           <div className="section-label">
             <span>02</span>

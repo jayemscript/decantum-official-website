@@ -27,7 +27,6 @@ export default function SiteNavigation() {
     update();
     window.addEventListener("scroll", update, { passive: true });
 
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     document.body.classList.add("motion-ready");
     const revealTargets = document.querySelectorAll<HTMLElement>(".reveal");
     const observer = new IntersectionObserver(
@@ -41,27 +40,10 @@ export default function SiteNavigation() {
     );
     revealTargets.forEach((target) => observer.observe(target));
 
-    let frame = 0;
-    const parallax = () => {
-      if (frame) return;
-      frame = window.requestAnimationFrame(() => {
-        frame = 0;
-        if (!reduceMotion.matches) {
-          const scale = window.innerWidth <= 760 ? 0.075 : 0.16;
-          const limit = window.innerWidth <= 760 ? 54 : 110;
-          document.documentElement.style.setProperty("--hero-shift", `${Math.min(window.scrollY * scale, limit)}px`);
-        }
-      });
-    };
-    window.addEventListener("scroll", parallax, { passive: true });
-
     return () => {
       window.removeEventListener("scroll", update);
-      window.removeEventListener("scroll", parallax);
-      if (frame) window.cancelAnimationFrame(frame);
       observer.disconnect();
       document.body.classList.remove("motion-ready");
-      document.documentElement.style.removeProperty("--hero-shift");
     };
   }, []);
 
