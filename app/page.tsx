@@ -1,5 +1,6 @@
 import Image from "next/image";
 import BackgroundAudio from "./background-audio";
+import ConceptArtGallery from "./concept-art-gallery";
 import SiteNavigation from "./site-navigation";
 
 const people = [
@@ -144,6 +145,12 @@ export default function Home() {
               </figcaption>
             </figure>
           </div>
+        <div className="blink-identity reveal" aria-label="Blink Industries. Biological Life, Intelligence and Neural Kinetics. Engineering the future of existence.">
+          <span className="blink-kicker">THE CORPORATION BEHIND PROJECT: THE NEXT ONES</span>
+          <h3><span>B L I N K</span><small>INDUSTRIES</small></h3>
+          <p className="blink-expansion">Biological Life, Intelligence &amp; Neural Kinetics</p>
+          <p className="blink-tagline"><em>Engineering the future of existence.</em></p>
+        </div>
           <div className="narrative reveal">
             <p className="eyebrow">A STORY WITHOUT A BEGINNING</p>
             <h3>
@@ -169,6 +176,14 @@ export default function Home() {
             </div>
           </div>
         </section>
+      <section id="concept-art" className="concept-art section-pad" aria-labelledby="concept-art-title">
+        <div className="section-label"><span>VISUAL STUDIES</span><i /> POSSIBLE GAME WORLDS</div>
+        <div className="concept-art-heading">
+          <h2 id="concept-art-title">Possible<br /><em>worlds.</em></h2>
+          <p>AI-generated concept art exploring possible visual directions for Decantum. These images are early mood studies, not final in-game assets.</p>
+        </div>
+        <ConceptArtGallery />
+      </section>
         <section id="protagonists" className="characters-intro">
           <div className="section-label">
             <span>03—07</span>
