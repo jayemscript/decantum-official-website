@@ -1,5 +1,7 @@
 # Decantum: Season I — Origins
 
+<p align="center"><img src="public/images/Decantum%20Biotech%20Iris%20Emblem.png" alt="Decantum Biotech Iris Emblem" width="360"></p>
+
 *Humanity was not destroyed. It was redesigned.*
 
 ---
